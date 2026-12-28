@@ -1,0 +1,10 @@
+{
+  "mimamori": {
+    "ios": { "enabled": true, "latest": "1.0.15", "minimum": "1.0.14" },
+    "android": { "enabled": true, "latest": "1.0.15", "minimum": "1.0.14" }
+  },
+  "hajimari": {
+    "ios": { "enabled": true, "latest": "1.0.15", "minimum": "1.0.14" },
+    "android": { "enabled": true, "latest": "1.0.15", "minimum": "1.0.14" }
+  }
+}
