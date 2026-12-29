@@ -9,7 +9,9 @@
   },
   "hajimari": {
     "ios": {
-      "enabled": false
+      "enabled": true,
+      "minimum": "1.0.15",
+      "latest": "1.0.15"
     },
     "android": {
       "enabled": false
