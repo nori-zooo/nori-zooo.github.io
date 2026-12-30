@@ -4,9 +4,7 @@
       "enabled": false
     },
     "android": {
-      "enabled": true,
-      "minimum": "1.0.15",
-      "latest": "1.0.15"
+      "enabled": false
     }
   },
   "hajimari": {
@@ -14,9 +12,7 @@
       "enabled": false
     },
     "android": {
-      "enabled": true,
-      "minimum": "1.0.15",
-      "latest": "1.0.15"
+      "enabled": false
     }
   }
 }
