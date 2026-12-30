@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="教重卓也が個人で開発・運営する、あんしんプラットフォームの開発事例。">
+<title>あんしんプラットフォーム｜教重 卓也のポートフォリオ</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-head wrap">
+  <a href="#top" class="wordmark"><span class="dot"></span>CLASS ORANGE</a>
+  <nav aria-label="ページ内ナビゲーション"><a href="#apps">アプリ</a><a href="#design">設計</a><a href="#database">ER図</a><a href="#ai">AI活用</a></nav>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="intro">
+    <p class="eyebrow"><span></span>個人開発の事例</p>
+    <h1 id="hero-title">あんしん<br>プラットフォーム</h1>
+    <p class="lead">いつものアラームで、<br class="desktop-break">離れて暮らす家族に今日の様子を伝える。</p>
+    <p class="hero-body">一人暮らしの高齢者と家族をつなぐ2つのアプリを企画・開発しました。App StoreとGoogle Playで公開し、改善を続けています。</p>
+    <p class="author"><span>開発・運営</span><strong>教重 卓也</strong><span class="role">iOS・Android</span></p>
+    <a href="https://class-orange.com/" class="button">公式サイトを見る <span aria-hidden="true">↗</span></a>
+  </div>
+  <section class="hero-stage" aria-labelledby="example-title">
+    <h2 id="example-title">13時のウォーキングを例に</h2>
+    <div class="sequence">
+      <figure>
+        <a href="./assets/hajimari-02-checkin.png" data-view="本人用「はじまり」　13時のアラーム">
+          <img width="1320" height="2868" src="./assets/hajimari-02-checkin.png" alt="13時のウォーキングのアラームと「はじめよう」ボタン">
+        </a>
+        <figcaption><b>本人</b>アラームが鳴ったら<br>ボタンを押す</figcaption>
+      </figure>
+      <figure>
+        <a href="./assets/hajimari-08-confirmed-ripple.png" data-view="本人用「はじまり」　確認後の画面">
+          <img width="1320" height="2868" src="./assets/hajimari-08-confirmed-ripple.png" alt="押した後の画面。「ひと息つきながら」というメッセージが出る">
+        </a>
+        <figcaption><b>本人</b>確認が完了</figcaption>
+      </figure>
+      <figure>
+        <a href="./assets/mimamori-02-timeline.png" data-view="家族用「みまもり」　13時の確認記録">
+          <img width="1320" height="2868" src="./assets/mimamori-02-timeline.png" alt="家族の記録一覧で13時のウォーキングが確認済みになっている">
+        </a>
+        <figcaption><b>家族</b>確認した時刻が<br>家族に届く</figcaption>
+      </figure>
+    </div>
+    <p class="zoom-hint">画像を選ぶと拡大できます</p>
+  </section>
+  <p class="scope"><strong>担当範囲</strong><span>企画、画面とデータ連携の設計、実装、テスト、ストア公開、公開後の運用</span></p>
+</section>
+
+<section class="wrap block background-story" aria-labelledby="background-title">
+  <p class="eyebrow"><span></span>開発の背景</p>
+  <h2 id="background-title">一人暮らしを、家族や地域で支えられるように</h2>
+  <div class="background-copy">
+    <p>離れて暮らす親が、今日も元気に過ごしているかを知りたい。そこから開発を始めました。本人にとっても、気にかけてくれる人がいると感じられることが、安心や心の支えにつながればと思っています。</p>
+    <p>将来は、地域のケアマネージャーにも見守りに使ってもらいたいと考えています。異変に気づくのが遅れる不安から、高齢者への賃貸をためらう貸主もいます。日々の見守りが、行政や地域による住まい探しの支援にも役立てばと思っています。</p>
+  </div>
+</section>
+
+<section class="wrap block" id="apps" aria-labelledby="apps-title">
+  <p class="eyebrow"><span></span>アプリ</p>
+  <h2 id="apps-title">本人と家族をつなぐ、2つのアプリ</h2>
+  <div class="apps">
+    <article class="app-card peach">
+      <div class="app-copy">
+        <img class="icon" width="44" height="44" src="./assets/hajimari.png" alt="" loading="lazy">
+        <p class="tag">本人用</p><h3>あんしんのはじまり</h3>
+        <p>起床や散歩など、日々の予定に合わせてアラームを設定できます。本人が「はじめよう」を押すと、連携した家族の「みまもり」に時刻が届きます。</p>
+        <div class="store"><a href="https://apps.apple.com/jp/app/id6767998433" aria-label="あんしんのはじまりをApp Storeで見る">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.norizooo.hajimari" aria-label="あんしんのはじまりをGoogle Playで見る">Google Play ↗</a></div>
+      </div>
+      <a class="secondary-shot" href="./assets/hajimari-01-list.png" data-view="本人用「はじまり」　日々の予定">
+        <img width="1320" height="2868" src="./assets/hajimari-01-list.png" alt="ウォーキングや食事の準備を登録した本人のアラーム一覧" loading="lazy">
+      </a>
+    </article>
+    <article class="app-card sage">
+      <div class="app-copy">
+        <img class="icon" width="44" height="44" src="./assets/mimamori.png" alt="" loading="lazy">
+        <p class="tag">家族用</p><h3>あんしんのみまもり</h3>
+        <p>家族は「はじまり」から届いた記録で、本人の様子を確認できます。離れた場所からアラームを設定でき、活動記録が途切れたときは通知を受け取れます。</p>
+        <a class="notification-example" href="./assets/mimamori-08-notify.png" data-view="家族用「みまもり」　通知までの待ち時間">通知設定の画面を見る</a>
+        <div class="store"><a href="https://apps.apple.com/jp/app/id6767845940" aria-label="あんしんのみまもりをApp Storeで見る">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.norizooo.mimamori" aria-label="あんしんのみまもりをGoogle Playで見る">Google Play ↗</a></div>
+      </div>
+      <a class="secondary-shot" href="./assets/mimamori-02-timeline.png" data-view="家族用「みまもり」　みまもり記録">
+        <img width="1320" height="2868" src="./assets/mimamori-02-timeline.png" alt="みまもり記録の画面。13時のウォーキングが確認済みと表示されている" loading="lazy">
+      </a>
+    </article>
+  </div>
+</section>
+
+<section class="wrap block" id="design" aria-labelledby="design-title">
+  <p class="eyebrow"><span></span>設計</p>
+  <h2 id="design-title">毎日続けられる見守りを設計する</h2>
+  <div class="decisions">
+    <article><h3>アラームを日々の操作のきっかけに</h3><p>毎日、自分からアプリを開いて連絡するのは負担になり得ます。そこで、アラームを合図にし、普段の操作は大きなボタンを一度押すだけにしました。</p></article>
+    <article><h3>本人は端末認証、家族はメールで認証</h3><p>「はじまり」は端末を認証するため、本人は氏名やメールアドレスの登録、ログイン操作が不要です。「みまもり」の家族はメールで届くワンタイムパスワード（OTP）でログインし、固定パスワードを使い回すリスクを避けられます。</p></article>
+  </div>
+  <div class="flow" aria-label="確認記録の流れ"><div><b>はじまり</b><span>アラームを確認</span></div><span aria-hidden="true">→</span><div><b>Supabase</b><span>確認記録を保存・同期</span></div><span aria-hidden="true">→</span><div><b>みまもり</b><span>家族が記録を見る</span></div></div>
+  <section class="database-design" id="database" aria-labelledby="database-title">
+    <p class="eyebrow"><span></span>認証と端末管理の関係図（ER図）</p>
+    <h3 id="database-title">一人を複数の人で見守れる設計</h3>
+    <p class="database-intro">たとえば、兄と妹がそれぞれ両親を見守れます。見守る人と本人の端末を組み合わせごとに結ぶ、多対多の設計です。将来は、複数のケアマネージャーが見守りを分担する場面にも活かしたいと考えています。</p>
+    <figure class="er-diagram" aria-labelledby="er-caption">
+      <div class="er-grid">
+        <section class="er-entity family" aria-labelledby="er-auth">
+          <div class="er-title">
+            <span>みまもり ・ 家族</span>
+            <h4 id="er-auth">認証アカウント</h4>
+            <p>家族がメールアドレスで新規登録すると作成。</p>
+          </div>
+          <ul><li class="family-id">アカウントID</li><li>メールアドレス</li></ul>
+        </section>
+        <div class="er-connection" role="img" aria-label="認証アカウントと見守る人は1対1"><span>1</span><span>1</span></div>
+        <section class="er-entity family" aria-labelledby="er-person">
+          <div class="er-title">
+            <span>みまもり ・ 家族</span>
+            <h4 id="er-person">見守る人</h4>
+            <p>アカウント作成時に、同じIDでプロフィールを自動登録。</p>
+          </div>
+          <ul><li class="family-id">見守る人のID</li><li>メールアドレス</li><li>本人に伝える名前</li></ul>
+        </section>
+        <div class="er-connection" role="img" aria-label="見守る人1人につき、つながりは0件以上"><span>1</span><span>0件以上</span></div>
+        <section class="er-entity er-relationship" aria-labelledby="er-link">
+          <div class="er-title">
+            <span>両アプリ ・ 連携時</span>
+            <h4 id="er-link">見守りのつながり</h4>
+            <p>連携が成立したときに、家族と端末のIDを組にして登録。</p>
+          </div>
+          <ul><li class="family-id">見守る人のID</li><li class="device-id">本人の端末ID</li><li>通知までの待ち時間</li></ul>
+        </section>
+        <div class="er-connection" role="img" aria-label="本人の端末登録1件につき、つながりは0件以上"><span>0件以上</span><span>1</span></div>
+        <section class="er-entity device" aria-labelledby="er-device">
+          <div class="er-title">
+            <span>はじまり ・ 本人</span>
+            <h4 id="er-device">本人の端末登録</h4>
+            <p>本人がアプリを初めて起動すると、端末を自動登録。</p>
+          </div>
+          <ul><li class="device-id">本人の端末ID</li><li>アプリの種類</li><li>端末のOS</li></ul>
+        </section>
+      </div>
+      <figcaption id="er-caption">同じ印は共通のID、線の両端は対応する件数を示します。</figcaption>
+    </figure>
+    <p class="database-note">プライバシーに配慮し、本人は見守る相手ごとに記録の共有を一時停止できます。</p>
+  </section>
+  <p class="stack"><strong>使用技術</strong> TypeScript、React Native、Expo、Supabase（PostgreSQL、Auth、Realtime、Edge Functions）、Jest（自動テスト）、Swift・Kotlin（アラームの予約・停止など）</p>
+</section>
+
+<section class="ai-area" id="ai" aria-labelledby="ai-title">
+  <div class="wrap ai-grid">
+    <div class="ai-intro">
+      <p class="eyebrow"><span></span>AIを活用した開発</p>
+      <h2 id="ai-title">AIに任せること、<br>自分で判断すること</h2>
+      <p>Claude CodeとCodexに調査や実装を任せ、利用者に必要な動作と、変更を採用するかどうかは私が判断します。</p>
+      <aside class="ai-example">
+        <h3>修正が複雑になったら、仕様に立ち返る</h3>
+        <p>不具合を直す過程で例外処理が増え始めたら、いったん手を止めます。利用者に必要な動作を確かめ、より少ない手順や条件で実現できるよう、仕様を見直します。</p>
+      </aside>
+    </div>
+    <ol class="ai-steps">
+      <li><h3>判断の経緯をGitHub Issueに残す</h3><p>GitHub Issueを「外部記憶」として使い、判断の理由、確認結果、残りの作業を記録します。担当するAIが変わっても、その記録を読んで作業を引き継げます。</p></li>
+      <li><h3>複数のAIに作業を分担させる</h3><p>共通の仕様書と開発ルールを用意し、Claude CodeとCodexに別々の作業を並行して任せられるようにしました。</p></li>
+      <li><h3>影響の大きい操作を事前に止める</h3><p>AIに任せる範囲を決め、データベースの初期化などは実行前に止めます。こうした手順や制限を整える取り組みが、ハーネスエンジニアリングです。</p></li>
+      <li><h3>AIで事前に確認し、自分で最終確認する</h3><p>コミット前に、AIにコードの点検と自動テストを任せます。変更を取り込む前に、私がプルリクエスト全体とテスト結果を見直し、アラームなどは実機でも確かめます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap block follow-up" aria-labelledby="follow-title">
+  <h2 id="follow-title">開発・改善事例</h2>
+  <div class="decisions">
+    <article>
+      <h3>ロック画面で止めた時刻も家族に届く</h3>
+      <p>携帯の画面がロックされていてもアラームが鳴ります。本人がロックを解除せずに止めると、その時刻を自動で記録し、家族の「みまもり」に表示します。</p>
+    </article>
+    <article>
+      <h3>アラームの再表示を引き起こすライブラリを修正</h3>
+      <p>iPhoneでアラーム音が止まったあとも、画面に9分おきに通知が出る問題を実機で再現しました。原因はライブラリの自動再通知設定でした。ライブラリをフォーク（複製）して設定を外し、再表示が起きないことを実機のログで確認しました。</p>
+    </article>
+  </div>
+  <a href="https://class-orange.com/" class="button">公式サイトを見る <span aria-hidden="true">↗</span></a>
+</section>
+</main>
+<footer class="site-foot wrap"><span>Class Orange ／ 教重 卓也</span><a href="#top">ページ上部へ ↑</a></footer>
+<dialog id="screen-viewer" aria-labelledby="screen-caption">
+  <form method="dialog"><strong id="screen-caption"></strong><button autofocus>閉じる</button></form>
+  <img alt="">
+</dialog>
+<script>
+  const viewer = document.querySelector('#screen-viewer');
+  if (typeof viewer.showModal === 'function') {
+    for (const link of document.querySelectorAll('[data-view]')) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const image = viewer.querySelector('img');
+        image.src = link.href;
+        image.alt = link.querySelector('img')?.alt || link.dataset.view;
+        viewer.querySelector('strong').textContent = link.dataset.view;
+        viewer.showModal();
+      });
+    }
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
+  }
+</script>
+</body>
+</html>
